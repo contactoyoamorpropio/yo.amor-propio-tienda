@@ -822,12 +822,6 @@ src="https://www.facebook.com/tr?id=1479268100932937&ev=PageView&noscript=1"
 <body>
 
 <div class="sticky-top-stack">
-  <div class="black-days-bar" id="blackDaysBar">
-    <div class="wrap black-days-bar-inner">
-      <span>🖤 <strong>BLACK DAYS:</strong> <span class="bdb-long">Combo Mujer +35 (20 en 1 + Drenaje Linfático) por $100.000 <span style="opacity:.75; text-decoration:line-through;">$140.000</span> · Envío gratis<span data-hasta="2026-12-01"> · Hasta el 1 de diciembre</span></span><span class="bdb-short">Combo Mujer +35 a $100.000</span></span>
-      <a href="#card-combo-black-days-mujer35" class="black-days-bar-link">Ver oferta</a>
-    </div>
-  </div>
   <header class="site">
     <div class="wrap header-row">
       <a href="#top" class="logo-link">
@@ -851,48 +845,6 @@ src="https://www.facebook.com/tr?id=1479268100932937&ev=PageView&noscript=1"
   </header>
 </div>
 
-  <!-- Banner principal Black Days: primero que ve el tráfico de pauta. El botón
-       reutiliza el mismo "Comprar ahora" de la tarjeta del combo (carrito + Pixel
-       + checkout), así no se duplica lógica de compra. -->
-  <section class="bd-hero" id="black-days" aria-labelledby="bdTitle">
-    <div class="wrap">
-      <p class="bd-kicker">¡Solo para mujeres +35!</p>
-      <h2 class="bd-title" id="bdTitle">BLACK DAYS</h2>
-      <p class="bd-sub"><strong>Combo Mujer +35:</strong> YO Mujer 20 en 1 + YO Detox Drenaje Linfático<span class="bd-sub-extra">, a precio especial<span data-hasta="2026-12-01"> hasta el 1 de diciembre</span></span>.</p>
-      <div class="bd-main">
-      <div class="bd-products">
-        <article class="bd-prod">
-          <div class="bd-photo"><img src="bd-20-en-1.jpg" alt="Frasco real de YO Mujer 20 en 1 (Magnesium Complex for women)" width="720" height="900" fetchpriority="high" decoding="async"><span class="bd-ref">Magnesium Complex 20 en 1 · For women</span></div>
-          <div class="bd-prod-body">
-            <h3>YO Mujer 20 en 1</h3>
-            <ul>
-              <li>Apoya tu equilibrio hormonal</li>
-              <li>Piel, cabello y uñas: colágeno + biotina</li>
-              <li>Energía y descanso con magnesio, D3 y K2</li>
-            </ul>
-          </div>
-        </article>
-        <div class="bd-plus" aria-hidden="true">+</div>
-        <article class="bd-prod">
-          <div class="bd-photo"><img src="bd-drenaje-linfatico.jpg" alt="Frasco real de YO Detox Drenaje Linfático" width="720" height="900" fetchpriority="high" decoding="async"><span class="bd-ref">Drenaje linfático Satoomi · 5 activos</span></div>
-          <div class="bd-prod-body">
-            <h3>YO Detox Drenaje Linfático</h3>
-            <ul>
-              <li>Ayuda a desinflamar y reducir la retención</li>
-              <li>Depura con té verde y chlorella</li>
-              <li>Alto en vitamina C para tus defensas</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-      <div class="bd-buy">
-        <div class="bd-price"><s>$140.000</s><b>$100.000</b><span class="bd-save">Ahorra $40.000<span data-hasta="2026-12-01"> · hasta el 1 de dic.</span></span></div>
-        <button type="button" class="btn btn-accent bd-cta" id="bdBuyBtn">Comprar combo ahora</button>
-        <p class="bd-trust">✓ Envío GRATIS a toda Colombia · ✓ Pagas al recibir · ✓ Registro INVIMA</p>
-      </div>
-      </div>
-    </div>
-  </section>
 
 <div class="cod-top-banner">
   <div class="wrap cod-top-banner-inner">
@@ -1260,19 +1212,6 @@ src="https://www.facebook.com/tr?id=1479268100932937&ev=PageView&noscript=1"
       presentacion:"1x YO Día (480 ml) + 1x YO Noche (480 ml) · 50 porciones en total",
       ingredientes:["YO Día: Maca, Borojó y Chontaduro","YO Noche: Cidrón, Toronjil, Manzanilla y Cilantro"],
       beneficios:["Energía natural en el día y relajación real en la noche","Ahorras $21.000 frente a comprarlos por separado","Ideal para probar dos líneas distintas de una vez"]
-    },
-    // Combo Black Days: mismo patrón que el combo YO Día + YO Noche (isCombo +
-    // comboStrike/comboBadge), con blackDays:true solo para aplicar el estilo
-    // visual negro/dorado de la tarjeta (ver productsGridHtml y .black-days CSS).
-    // No tiene fecha de vencimiento automática: se retira manualmente cuando
-    // Sergio decida terminar la promoción.
-    {
-      id:"combo-black-days-mujer35", name:"Combo Mujer +35 · Black Days", line:"Black Days", color:"var(--blackgold)", img:"combo-black-days-mujer35.jpg",
-      tagline:"El dúo definitivo para desinflamar, nutrir y verte radiante.", price:100000,
-      isCombo:true, blackDays:true, comboStrike:140000, comboBadge:"Ahorra $40.000",
-      presentacion:"1x YO Mujer 20 en 1 (120 cápsulas) + 1x YO Detox Drenaje Linfático (120 unidades)",
-      ingredientes:["YO Mujer 20 en 1: Magnesio, D3 y K2, Colágeno, Biotina","YO Detox: Saúco, Cúrcuma, Acerola, Té verde y Chlorella"],
-      beneficios:["Pensado para mujeres +35: equilibrio hormonal, piel y desinflamación","Ahorras $40.000 frente a comprarlos por separado","Edición Black Days: precio especial por tiempo limitado"]
     }
   ];
 
@@ -1305,6 +1244,16 @@ src="https://www.facebook.com/tr?id=1479268100932937&ev=PageView&noscript=1"
   }
 
   var cart = loadCart();
+  // Si alguien tenía guardado un producto que ya no está en la tienda (por
+  // ejemplo una promoción que se retiró), se quita del carrito para que el
+  // carrito y el formulario sigan funcionando.
+  (function(){
+    var changed = false;
+    for(var k in cart){
+      if(!productById(k) || !(cart[k] > 0)){ delete cart[k]; changed = true; }
+    }
+    if(changed) saveCart(cart);
+  })();
 
   function productsGridHtml(){
     return PRODUCTS.map(function(p){
